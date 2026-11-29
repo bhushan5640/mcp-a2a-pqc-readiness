@@ -1,0 +1,44 @@
+{
+  "review_status": "pass",
+  "files": [
+    {
+      "original_filename": "scripts/private_pki_v2/runner.py",
+      "source_sha256": "a41015e5031c1f8f711febfbf0db9ef5c360d69f444b9d129bc6f2db816af77a",
+      "packaged_sha256": "cafc73fb853cb630d4b0e51298caf77aa493ddfbb5e39827ac47299f15d832d1",
+      "adapted": true
+    },
+    {
+      "original_filename": "scripts/private_pki_v2/validate_output.py",
+      "source_sha256": "5f04d0ffb9ebb293448cdb58c700b3438d9b6967176a42abea9bc8af731a28e7",
+      "packaged_sha256": "5f04d0ffb9ebb293448cdb58c700b3438d9b6967176a42abea9bc8af731a28e7",
+      "adapted": false
+    },
+    {
+      "original_filename": "scripts/private_pki_v2/build_openssl.sh",
+      "source_sha256": "6ee04bf081d2774b95e7f6a7f7c022a00c990c623cee636de1358f34a548b8dd",
+      "packaged_sha256": "6ee04bf081d2774b95e7f6a7f7c022a00c990c623cee636de1358f34a548b8dd",
+      "adapted": false
+    },
+    {
+      "original_filename": "scripts/private_pki_v2/bootstrap.sh",
+      "source_sha256": "7a1e719ebcb3361272b97d6cccb79a5941cf21895ebadaf91f4fcbe3bea431f9",
+      "packaged_sha256": "dcedb1b38f1a49fe9faaf792c4fde9f5dd20f2c152cc70dbf5222a17596ad638",
+      "adapted": true
+    },
+    {
+      "original_filename": "scripts/private_pki_v2/TransportClient.java",
+      "source_sha256": "1905662b46bfbec1e7fb9b7cad014ed894d4f97ab2280702826aa0a44519a9cc",
+      "packaged_sha256": "1905662b46bfbec1e7fb9b7cad014ed894d4f97ab2280702826aa0a44519a9cc",
+      "adapted": false
+    },
+    {
+      "original_filename": "scripts/private_pki_v2/node_transport.mjs",
+      "source_sha256": "aeb55992a7aef66afdd5925dff54ef1be31db2118227cbdc03ece588105a4ae8",
+      "packaged_sha256": "aeb55992a7aef66afdd5925dff54ef1be31db2118227cbdc03ece588105a4ae8",
+      "adapted": false
+    }
+  ],
+  "packaged_measurement_logic_changed": false,
+  "raw_results_or_private_artifacts_included": false,
+  "independent_scientific_review": "pass"
+}

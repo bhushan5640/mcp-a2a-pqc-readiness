@@ -1,0 +1,4 @@
+profile,eligible,accounted,attempted,verified,hybrid,classical,classical_tls12_generic_ecdh,original_analyzer_other_group,other_group,unknown_group,unknown_or_not_verified,hybrid_over_verified,hybrid_over_eligible
+reference-default,4739,4739,4512,4309,3221,1088,53,53,0,0,430,0.7475052216291483,0.6796792572272632
+tls13-default,4739,4739,4512,4233,3219,1014,0,0,0,0,506,0.7604535790219702,0.6792572272631356
+tls13-hybrid,4739,4739,4511,3216,3216,0,0,0,0,0,1523,1.0,0.6786241823169445

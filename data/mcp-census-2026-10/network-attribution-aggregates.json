@@ -1,0 +1,62 @@
+{
+  "four_edge_network_aggregate": {
+    "reference-default": {
+      "classes": [
+        "cloudflare",
+        "aws_cloudfront",
+        "fastly",
+        "azure_frontdoor"
+      ],
+      "hybrid": 2068,
+      "hybrid_share_of_all_profile_hybrid": 0.6420366345855324,
+      "non_provider_owned_hostname_hybrid": 2052,
+      "outside_hybrid": 1153,
+      "outside_hybrid_share_of_outside_verified": 0.5151921358355674,
+      "outside_verified": 2238,
+      "provider_owned_hostname_hybrid": 16,
+      "verified": 2071
+    },
+    "tls13-hybrid": {
+      "classes": [
+        "cloudflare",
+        "aws_cloudfront",
+        "fastly",
+        "azure_frontdoor"
+      ],
+      "hybrid": 2068,
+      "hybrid_share_of_all_profile_hybrid": 0.6430348258706468,
+      "non_provider_owned_hostname_hybrid": 2052,
+      "outside_hybrid": 1148,
+      "outside_hybrid_share_of_outside_verified": 1.0,
+      "outside_verified": 1148,
+      "provider_owned_hostname_hybrid": 16,
+      "verified": 2068
+    }
+  },
+  "hybrid_only_accepted_but_reference_selected_x25519_same_peer_count": 6,
+  "hybrid_only_accepted_but_reference_selected_x25519_total": 6,
+  "measurement_dates": [
+    "2026-10-16",
+    "2026-10-17"
+  ],
+  "notes": [
+    "Peer IPs are used for matching and counts only; safe outputs contain none.",
+    "Akamai has no complete publisher range snapshot in this method and remains unmatched unless another listed range wins.",
+    "ASN attribution was not computed.",
+    "Equal-prefix ties prefer CloudFront over other AWS services and Azure Front Door over other Azure tags; other cross-publisher ties use the documented class order."
+  ],
+  "profile_totals": {
+    "reference-default": {
+      "classical": 1088,
+      "hybrid": 3221,
+      "verified": 4309
+    },
+    "tls13-hybrid": {
+      "classical": 0,
+      "hybrid": 3216,
+      "verified": 3216
+    }
+  },
+  "range_snapshot_date": "2026-10-20",
+  "scope": "Published network range matches; unmatched peers are not identified origins."
+}

@@ -1,0 +1,362 @@
+{
+  "files": [
+    {
+      "bytes": 117,
+      "path": ".gitattributes",
+      "sha256": "70bb3ca7c0a647c0c524843ac90af55cd218eacf092ac29aa9d68529bc4896e6"
+    },
+    {
+      "bytes": 118,
+      "path": ".gitignore",
+      "sha256": "87172479eac9f36b35db97127caa0478c35d06cd0127f0c2ccf766f98dc8218e"
+    },
+    {
+      "bytes": 976,
+      "path": "DATA-LICENSE-CC-BY-4.0.md",
+      "sha256": "fd1bf1ce1f2cadb9e4e9ee82d8efe8fde56b2966f7641b8cd943e8749e064d3e"
+    },
+    {
+      "bytes": 1458,
+      "path": "LICENSE",
+      "sha256": "66295c762c4cb63dce8fff7693b4be18d436119d01275dfa51513e606bebb633"
+    },
+    {
+      "bytes": 3171,
+      "path": "README.md",
+      "sha256": "d71d66b0b504959fdefecb65c7c35501f7e94214f6e69757167bb7b9484d1d37"
+    },
+    {
+      "bytes": 3322,
+      "path": "RELEASE-NOTES.md",
+      "sha256": "46dada3dbb70c07e9c95d8fe3a91610c60924bf21e08a10ebb2fcb8352ebd3f1"
+    },
+    {
+      "bytes": 22907,
+      "path": "SOURCE-PROVENANCE.json",
+      "sha256": "fa1c5cd5fa69d3de96da9457d3b4b1ac195af7e5a3e2a13f4c4bc2cc43f03edc"
+    },
+    {
+      "bytes": 6168,
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "sha256": "e4e9dac3da85ce6da06677a56af06f8ff77de35b1245ef6f58ece49101f15abd"
+    },
+    {
+      "bytes": 2376,
+      "path": "VALIDATION.json",
+      "sha256": "e217042b251f3399541df5de486a138becf768afe5afbc9005685435de28e9bb"
+    },
+    {
+      "bytes": 3260,
+      "path": "VS-CODE-MCP-TLS-RETEST-2026-11-11.md",
+      "sha256": "a51eb3ac25bad1c9c0b879f6b7fe0abc1183b129a0782ad10ee6fe18453a032f"
+    },
+    {
+      "bytes": 1568,
+      "path": "data/AS-ALGORITHM-DEFINITIONS.md",
+      "sha256": "d488e687f75d1b6518c7e0e7a4568b0352f7b3a8f3c27e42f616ea0d17118be3"
+    },
+    {
+      "bytes": 3691,
+      "path": "data/BASELINE-DATA-DICTIONARY.md",
+      "sha256": "7fa3467535d6faed3868cdffd80ca5ff3fd58593e902ff15e473e2ab0525bd71"
+    },
+    {
+      "bytes": 1961,
+      "path": "data/JAVA-V3-DEFINITIONS.md",
+      "sha256": "acf31377a838db8e6d94fd133282b5555d8da966e5acc772d1d5b9e7a28908c5"
+    },
+    {
+      "bytes": 960,
+      "path": "data/JAVA-V3-PROVENANCE.json",
+      "sha256": "5cc9e53cd0c1c4b0cf1caadc0f95833c4654137f1cfc1a2a3d7d50c3bc70451b"
+    },
+    {
+      "bytes": 1948,
+      "path": "data/RUNTIME-DATASET-NOTES.md",
+      "sha256": "9eeb36d3657340041cd2d9ab43cb7f4a172d48fe7fae33d5059272e98f5a8f1a"
+    },
+    {
+      "bytes": 1689,
+      "path": "data/agent-cards-2026-10/README.md",
+      "sha256": "94c9998157701203016c44c1719b2fc822dab4f3131d1d4cda00c0caaefedb2e"
+    },
+    {
+      "bytes": 1077,
+      "path": "data/agent-cards-2026-10/summary.json",
+      "sha256": "d9384a0f474e0bbf17c93b9cc4fde90ef211ec43f039835e290da3f081c65d29"
+    },
+    {
+      "bytes": 11260,
+      "path": "data/as-signing-algorithm-aggregates-v3.json",
+      "sha256": "2962a92ed9b5135c04f84e616d143263a2b8488139c6d8398514e834e69aa5aa"
+    },
+    {
+      "bytes": 34157,
+      "path": "data/authority-tls-observations.csv",
+      "sha256": "1752bfd35f45a35ad5e7f52d43032737ca8bf221c3fe09b898c5bbeab8d05d90"
+    },
+    {
+      "bytes": 5210,
+      "path": "data/client-runtime-observations.csv",
+      "sha256": "4ef6eb50bc0a64bbbd5896e9224127d124545bdbb35ab94f1e7c6a919126db3d"
+    },
+    {
+      "bytes": 1816,
+      "path": "data/java-v3-paired-observations.csv",
+      "sha256": "46fa50cb4eb4df755aee307a1255f92652b6284af3c2c95670f197ea47cbe9c4"
+    },
+    {
+      "bytes": 3827,
+      "path": "data/mcp-census-2026-10/README.md",
+      "sha256": "92edf5335c17c703b4bfa005cb1ebddc7f72b0089d9086ce571bf562718ceaa9"
+    },
+    {
+      "bytes": 1312,
+      "path": "data/mcp-census-2026-10/authority-url-comparison.csv",
+      "sha256": "fdd8ff87cf70c15693be6a35c4ad5c32d56e02c944f07ccfab87c0bf25dfd202"
+    },
+    {
+      "bytes": 8098,
+      "path": "data/mcp-census-2026-10/authorization-algorithm-advertisements.csv",
+      "sha256": "2d0ed2f743245b86f967f82c4b223311226f4860920b686de77252de2f1dad1a"
+    },
+    {
+      "bytes": 1997,
+      "path": "data/mcp-census-2026-10/network-attribution-aggregates.json",
+      "sha256": "530bed4038181c1c292139edfd10ff8f3d31b05ab1765781893d87392f95b636"
+    },
+    {
+      "bytes": 2778,
+      "path": "data/mcp-census-2026-10/registry-strata.csv",
+      "sha256": "2ecb66de6163cfa9768f434875753f07db888e5d20d3ca3000c7853d35cc15a0"
+    },
+    {
+      "bytes": 744,
+      "path": "data/mcp-census-2026-10/resource-issuer-discordance.csv",
+      "sha256": "30ff798f34291bc9790c5932e42180053b5d9baf82a333eace5446d6d7af3945"
+    },
+    {
+      "bytes": 15803,
+      "path": "data/mcp-census-2026-10/summary.json",
+      "sha256": "aaea04643a3aa082cb4d06c33c1ce5a480a8049d68d6df55b56ba2e867a9b5d1"
+    },
+    {
+      "bytes": 4040,
+      "path": "data/mcp-census-2026-10/tls-outcomes.csv",
+      "sha256": "723c306a98fa7e7d8b434eb284942519718409a87f2a67d74fd42fff8e813005"
+    },
+    {
+      "bytes": 488,
+      "path": "data/mcp-census-2026-10/tls-profiles.csv",
+      "sha256": "d43ed90c6b2619a9ceed37088ddac3c4a951199c0a57e742d7179d4714f82fbb"
+    },
+    {
+      "bytes": 212,
+      "path": "data/oauth-cross-authority-tls-pairs.csv",
+      "sha256": "bf19c45f4171019c8ecd3ee866fde6bef01c2a54f5f5f8028898f3637cc8561a"
+    },
+    {
+      "bytes": 2003,
+      "path": "data/oauth-metadata-summary.csv",
+      "sha256": "314ca8d798bceb699c06137f5d4e32368064cbbe47995d63263ef9a78717272c"
+    },
+    {
+      "bytes": 2757,
+      "path": "data/private-pki-client-matrix.csv",
+      "sha256": "314bf5c7baf84f82bc4bd21253a0efb59c87203a9511204a68ae632a8c90c5b0"
+    },
+    {
+      "bytes": 19398,
+      "path": "data/runtime-matrix-v2-observations.csv",
+      "sha256": "0f6341db77a78be1fad37bdfe88383fe95f14e43705150647cd114dd8e18e491"
+    },
+    {
+      "bytes": 756,
+      "path": "data/signature-policy-lab-reference.csv",
+      "sha256": "440f24e979b614b95cda86baa7d19abeb1fe25822a7a15734ea83a29f066f329"
+    },
+    {
+      "bytes": 5844,
+      "path": "findings/CLIENT-CONFIGURATIONS.md",
+      "sha256": "e8cc0eedd8f23b1a61934c578ffaf9dbc74f26a1a9740d77a1fb5a7a61495acb"
+    },
+    {
+      "bytes": 3448,
+      "path": "reproducibility/README.md",
+      "sha256": "510e8cd5a4b9231f1d225000b17a19d5eccd6a1d77b772ba449d2699447836a8"
+    },
+    {
+      "bytes": 956,
+      "path": "reproducibility/as-algorithms-v3/verify_aggregates.py",
+      "sha256": "866a0ef3864ee752ebd1e2e86f724af38a943da7b07c86ebb83a99a6be79a923"
+    },
+    {
+      "bytes": 2282,
+      "path": "reproducibility/java-v3/README.md",
+      "sha256": "4847029893eddd43529aff71d26f1f0a43367ca6f124bc6bad74de935a6352a9"
+    },
+    {
+      "bytes": 2706,
+      "path": "reproducibility/java-v3/SOURCE-PROVENANCE.json",
+      "sha256": "eb800ace3ffc695c4a87843b20212c2173ca86d21964da83861df8e469da5677"
+    },
+    {
+      "bytes": 3156,
+      "path": "reproducibility/java-v3/bootstrap.sh",
+      "sha256": "0fb5d7f3c5b9daa29d107dd6e1e6a42ff2cdd3fad76d5a3a6b83560f4ec82e4a"
+    },
+    {
+      "bytes": 1957,
+      "path": "reproducibility/java-v3/config.json",
+      "sha256": "2fd83b5a36d29c84dfd9d30b5c3560c8dbe829724ba5191b602308620e2acae3"
+    },
+    {
+      "bytes": 3890,
+      "path": "reproducibility/java-v3/runner.py",
+      "sha256": "a17a5476ae9d96eee2697d3df760a356ac6bf82ba7c137066c77526f1c9f4cd1"
+    },
+    {
+      "bytes": 2150,
+      "path": "reproducibility/node-matrix/summarize-tls.mjs",
+      "sha256": "e85c95b779298553a64270cec9c56db6984cf129dd053def50dc2fac87df2962"
+    },
+    {
+      "bytes": 1484,
+      "path": "reproducibility/node-matrix/summarize.mjs",
+      "sha256": "36e6a50c8474746c6bb52b015380ff617b97ac24eac6a62660bc16779a3b608f"
+    },
+    {
+      "bytes": 6116,
+      "path": "reproducibility/owned-policy-lab/policy_lab.py",
+      "sha256": "b51d3242c6cb3073d0ad90e841d36e0fc655012cc0949b8404f3ad989576c04e"
+    },
+    {
+      "bytes": 604,
+      "path": "reproducibility/owned-policy-lab/requirements.lock",
+      "sha256": "f5bd9e81f763dce6b697b1811c98fe40593929eadce050ca07e422d274bf0abf"
+    },
+    {
+      "bytes": 93,
+      "path": "reproducibility/owned-policy-lab/requirements.txt",
+      "sha256": "739fa5fbed4d9ad52dbff6782452807ef2e9c764514121c0fb591a36bd7656fb"
+    },
+    {
+      "bytes": 2738,
+      "path": "reproducibility/private-pki-lab/README.md",
+      "sha256": "9836729dcd5cf6e7981d327807e35063fac2c43e0064b1c96470920837b79fc4"
+    },
+    {
+      "bytes": 1926,
+      "path": "reproducibility/private-pki-lab/SOURCE-PROVENANCE.json",
+      "sha256": "d1665d52be59eac6848dafe10b59d17905395e0697d419449478197865ed63bc"
+    },
+    {
+      "bytes": 2724,
+      "path": "reproducibility/private-pki-lab/TransportClient.java",
+      "sha256": "1905662b46bfbec1e7fb9b7cad014ed894d4f97ab2280702826aa0a44519a9cc"
+    },
+    {
+      "bytes": 2997,
+      "path": "reproducibility/private-pki-lab/bootstrap.sh",
+      "sha256": "dcedb1b38f1a49fe9faaf792c4fde9f5dd20f2c152cc70dbf5222a17596ad638"
+    },
+    {
+      "bytes": 1300,
+      "path": "reproducibility/private-pki-lab/build_openssl.sh",
+      "sha256": "6ee04bf081d2774b95e7f6a7f7c022a00c990c623cee636de1358f34a548b8dd"
+    },
+    {
+      "bytes": 1670,
+      "path": "reproducibility/private-pki-lab/node_transport.mjs",
+      "sha256": "aeb55992a7aef66afdd5925dff54ef1be31db2118227cbdc03ece588105a4ae8"
+    },
+    {
+      "bytes": 14221,
+      "path": "reproducibility/private-pki-lab/runner.py",
+      "sha256": "cafc73fb853cb630d4b0e51298caf77aa493ddfbb5e39827ac47299f15d832d1"
+    },
+    {
+      "bytes": 2424,
+      "path": "reproducibility/private-pki-lab/validate_output.py",
+      "sha256": "5f04d0ffb9ebb293448cdb58c700b3438d9b6967176a42abea9bc8af731a28e7"
+    },
+    {
+      "bytes": 2499,
+      "path": "reproducibility/runtime-matrix-v2/README.md",
+      "sha256": "5beac9290c0c5664e72458f75be0f4ca566f795480e4fbab1d94426455c10c54"
+    },
+    {
+      "bytes": 3730,
+      "path": "reproducibility/runtime-matrix-v2/SOURCE-PROVENANCE.json",
+      "sha256": "f3cf3795f9ab2b6a340745925b148b0ef0dec6478e195c963d092eeef517a3e8"
+    },
+    {
+      "bytes": 2752,
+      "path": "reproducibility/runtime-matrix-v2/TransportClient.java",
+      "sha256": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c"
+    },
+    {
+      "bytes": 4022,
+      "path": "reproducibility/runtime-matrix-v2/bootstrap.sh",
+      "sha256": "552a191d962404b372360db18f7f64e99c6af566b742f110f33fb334f5c5d23b"
+    },
+    {
+      "bytes": 1417,
+      "path": "reproducibility/runtime-matrix-v2/cohort.json",
+      "sha256": "6c019ae6b8bdc6d3d06e4735170dad42cadd823e698287ff29f00aac3e0d1706"
+    },
+    {
+      "bytes": 230,
+      "path": "reproducibility/runtime-matrix-v2/go-release.json",
+      "sha256": "d84d5366bf5cd709cd78fcdc7ae844f36ad066c4e608b50a6daf7e6803f9d94d"
+    },
+    {
+      "bytes": 471,
+      "path": "reproducibility/runtime-matrix-v2/go.mod",
+      "sha256": "6d7f1583c5524b764806a5b83cfb8dc39685fdace0f240453e90568584071788"
+    },
+    {
+      "bytes": 2028,
+      "path": "reproducibility/runtime-matrix-v2/go.sum",
+      "sha256": "6184efde48a3053a9ac99d80aa3709071979585108b182ef17463500fa0be91f"
+    },
+    {
+      "bytes": 3666,
+      "path": "reproducibility/runtime-matrix-v2/go_client.go",
+      "sha256": "5d0d2dbf02a58e8082efd2f64b8c836bb57455c4233983f2ae3b9c4a344af657"
+    },
+    {
+      "bytes": 4700,
+      "path": "reproducibility/runtime-matrix-v2/python_client.py",
+      "sha256": "4978fc0d0a0dc78536c9b420c73e9410690c8211e9ce711b4329624f65a62a2a"
+    },
+    {
+      "bytes": 62777,
+      "path": "reproducibility/runtime-matrix-v2/requirements.lock",
+      "sha256": "c385431b98f41691c26c848ca069a03064c4c0c708eeb35dfccdf13ca3d2a628"
+    },
+    {
+      "bytes": 16237,
+      "path": "reproducibility/runtime-matrix-v2/runner.py",
+      "sha256": "bc5131f430c7c237a7f0fe279940c3a57d873a8341ce073b0371c5efed3e0aa8"
+    },
+    {
+      "bytes": 3002,
+      "path": "reproducibility/runtime-matrix-v2/test_observer.py",
+      "sha256": "1340093a0c6ae798a2c70ed8c82e93f1df12e6c130b73e3cf00264bebee898a6"
+    },
+    {
+      "bytes": 4917,
+      "path": "reproducibility/verify_release.py",
+      "sha256": "8daf65ec6e27904f9692e4c2a807df07d0a717b0d34467361b658534b8e42f00"
+    },
+    {
+      "bytes": 279453,
+      "path": "slides/PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
+      "sha256": "c2df893b4eeac5e87c625449d11b2c35aebfd691e81f224a8fcda4cce5d6b078"
+    }
+  ],
+  "manifest_self_hash_omitted": true,
+  "release_date": "2026-11-29",
+  "schema_version": 1
+}

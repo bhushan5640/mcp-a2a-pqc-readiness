@@ -1,0 +1,7 @@
+profile,unit,eligible_cross_authority_pairs,comparable,unavailable,any_group_difference,resource_hybrid_issuer_classical,resource_classical_issuer_hybrid,same_group,different_tls_protocol,generic_tls12_ecdh_in_pair,named_curve_hybrid_classical_difference
+reference-default,resource_url_exact_issuer_pair,394,394,0,55,12,39,339,7,10,49
+reference-default,directed_resource_issuer_authority_pair,330,330,0,53,12,39,277,5,8,49
+tls13-default,resource_url_exact_issuer_pair,394,382,12,52,13,39,330,0,0,52
+tls13-default,directed_resource_issuer_authority_pair,330,320,10,52,13,39,268,0,0,52
+tls13-hybrid,resource_url_exact_issuer_pair,394,256,138,0,0,0,256,0,0,0
+tls13-hybrid,directed_resource_issuer_authority_pair,330,217,113,0,0,0,217,0,0,0

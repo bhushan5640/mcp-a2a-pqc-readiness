@@ -1,0 +1,58 @@
+{
+  "mcp_cohort": [
+    {
+      "hostname": "api.githubcopilot.com",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
+    {
+      "hostname": "mcp.stripe.com",
+      "url": "https://mcp.stripe.com"
+    },
+    {
+      "hostname": "mcp.notion.com",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    {
+      "hostname": "mcp.linear.app",
+      "url": "https://mcp.linear.app/mcp"
+    },
+    {
+      "hostname": "mcp.figma.com",
+      "url": "https://mcp.figma.com/mcp"
+    },
+    {
+      "hostname": "mcp.context7.com",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    {
+      "hostname": "docs.mcp.cloudflare.com",
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    },
+    {
+      "hostname": "observability.mcp.cloudflare.com",
+      "url": "https://observability.mcp.cloudflare.com/mcp"
+    },
+    {
+      "hostname": "bindings.mcp.cloudflare.com",
+      "url": "https://bindings.mcp.cloudflare.com/mcp"
+    },
+    {
+      "hostname": "mcp.grafana.com",
+      "url": "https://mcp.grafana.com/mcp"
+    }
+  ],
+  "a2a_cohort": [
+    {
+      "hostname": "kira.serezhkin.com",
+      "url": "https://kira.serezhkin.com/.well-known/agent-card.json"
+    },
+    {
+      "hostname": "getbody.md",
+      "url": "https://getbody.md/.well-known/agent-card.json"
+    },
+    {
+      "hostname": "studio.tail7ba746.ts.net",
+      "url": "https://studio.tail7ba746.ts.net/.well-known/agent-card.json"
+    }
+  ]
+}

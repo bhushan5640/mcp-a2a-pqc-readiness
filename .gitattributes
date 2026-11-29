@@ -1,0 +1,3 @@
+# Preserve exact release bytes and the recorded SHA-256 hashes on every platform.
+* -text
+*.csv whitespace=cr-at-eol

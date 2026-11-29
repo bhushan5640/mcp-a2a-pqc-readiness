@@ -1,0 +1,392 @@
+{
+  "baseline_manifest_members_verified": 68,
+  "baseline_manifest_sha256": "4339fa64054c4a68bc73edaf3a2bad68828fbab30e7e2630a2f984a0e9d3e213",
+  "note": "Source paths identify local historical inputs, not bundled files. Source hashes bind provenance; they do not make excluded raw evidence available. Later documentation corrections are described in RELEASE-NOTES.md.",
+  "release_date": "2026-11-29",
+  "sources": [
+    {
+      "destination": "data/AS-ALGORITHM-DEFINITIONS.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/AS-ALGORITHM-DEFINITIONS.md",
+      "source_sha256": "d488e687f75d1b6518c7e0e7a4568b0352f7b3a8f3c27e42f616ea0d17118be3",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/JAVA-V3-DEFINITIONS.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/JAVA-V3-DEFINITIONS.md",
+      "source_sha256": "acf31377a838db8e6d94fd133282b5555d8da966e5acc772d1d5b9e7a28908c5",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/JAVA-V3-PROVENANCE.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/JAVA-V3-PROVENANCE.json",
+      "source_sha256": "5cc9e53cd0c1c4b0cf1caadc0f95833c4654137f1cfc1a2a3d7d50c3bc70451b",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/RUNTIME-DATASET-NOTES.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/RUNTIME-DATASET-NOTES.md",
+      "source_sha256": "9eeb36d3657340041cd2d9ab43cb7f4a172d48fe7fae33d5059272e98f5a8f1a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/as-signing-algorithm-aggregates-v3.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/as-signing-algorithm-aggregates-v3.json",
+      "source_sha256": "2962a92ed9b5135c04f84e616d143263a2b8488139c6d8398514e834e69aa5aa",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/authority-tls-observations.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/authority-tls-observations.csv",
+      "source_sha256": "1752bfd35f45a35ad5e7f52d43032737ca8bf221c3fe09b898c5bbeab8d05d90",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/client-runtime-observations.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/client-runtime-observations.csv",
+      "source_sha256": "4ef6eb50bc0a64bbbd5896e9224127d124545bdbb35ab94f1e7c6a919126db3d",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/java-v3-paired-observations.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/java-v3-paired-observations.csv",
+      "source_sha256": "46fa50cb4eb4df755aee307a1255f92652b6284af3c2c95670f197ea47cbe9c4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/oauth-cross-authority-tls-pairs.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/oauth-cross-authority-tls-pairs.csv",
+      "source_sha256": "bf19c45f4171019c8ecd3ee866fde6bef01c2a54f5f5f8028898f3637cc8561a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/oauth-metadata-summary.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/oauth-metadata-summary.csv",
+      "source_sha256": "314ca8d798bceb699c06137f5d4e32368064cbbe47995d63263ef9a78717272c",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/private-pki-client-matrix.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/private-pki-client-matrix.csv",
+      "source_sha256": "314bf5c7baf84f82bc4bd21253a0efb59c87203a9511204a68ae632a8c90c5b0",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/runtime-matrix-v2-observations.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/runtime-matrix-v2-observations.csv",
+      "source_sha256": "0f6341db77a78be1fad37bdfe88383fe95f14e43705150647cd114dd8e18e491",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/signature-policy-lab-reference.csv",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/data/signature-policy-lab-reference.csv",
+      "source_sha256": "440f24e979b614b95cda86baa7d19abeb1fe25822a7a15734ea83a29f066f329",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/README.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/README.md",
+      "source_sha256": "7142b9be629161c63f550fee54614a0505197d6ec9b59485155d8cf08a667b15",
+      "transformation": "Documentation updated for combined release scope; licence terms retained"
+    },
+    {
+      "destination": "reproducibility/as-algorithms-v3/verify_aggregates.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/as-algorithms-v3/verify_aggregates.py",
+      "source_sha256": "866a0ef3864ee752ebd1e2e86f724af38a943da7b07c86ebb83a99a6be79a923",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/java-v3/README.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/java-v3/README.md",
+      "source_sha256": "4847029893eddd43529aff71d26f1f0a43367ca6f124bc6bad74de935a6352a9",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/java-v3/SOURCE-PROVENANCE.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/java-v3/SOURCE-PROVENANCE.json",
+      "source_sha256": "eb800ace3ffc695c4a87843b20212c2173ca86d21964da83861df8e469da5677",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/java-v3/bootstrap.sh",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/java-v3/bootstrap.sh",
+      "source_sha256": "0fb5d7f3c5b9daa29d107dd6e1e6a42ff2cdd3fad76d5a3a6b83560f4ec82e4a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/java-v3/config.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/java-v3/config.json",
+      "source_sha256": "2fd83b5a36d29c84dfd9d30b5c3560c8dbe829724ba5191b602308620e2acae3",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/java-v3/runner.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/java-v3/runner.py",
+      "source_sha256": "a17a5476ae9d96eee2697d3df760a356ac6bf82ba7c137066c77526f1c9f4cd1",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/node-matrix/summarize-tls.mjs",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/node-matrix/summarize-tls.mjs",
+      "source_sha256": "e85c95b779298553a64270cec9c56db6984cf129dd053def50dc2fac87df2962",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/node-matrix/summarize.mjs",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/node-matrix/summarize.mjs",
+      "source_sha256": "36e6a50c8474746c6bb52b015380ff617b97ac24eac6a62660bc16779a3b608f",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/owned-policy-lab/policy_lab.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/owned-policy-lab/policy_lab.py",
+      "source_sha256": "b51d3242c6cb3073d0ad90e841d36e0fc655012cc0949b8404f3ad989576c04e",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/owned-policy-lab/requirements.lock",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/owned-policy-lab/requirements.lock",
+      "source_sha256": "f5bd9e81f763dce6b697b1811c98fe40593929eadce050ca07e422d274bf0abf",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/owned-policy-lab/requirements.txt",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/owned-policy-lab/requirements.txt",
+      "source_sha256": "739fa5fbed4d9ad52dbff6782452807ef2e9c764514121c0fb591a36bd7656fb",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/README.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/README.md",
+      "source_sha256": "9836729dcd5cf6e7981d327807e35063fac2c43e0064b1c96470920837b79fc4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/SOURCE-PROVENANCE.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/SOURCE-PROVENANCE.json",
+      "source_sha256": "d1665d52be59eac6848dafe10b59d17905395e0697d419449478197865ed63bc",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/TransportClient.java",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/TransportClient.java",
+      "source_sha256": "1905662b46bfbec1e7fb9b7cad014ed894d4f97ab2280702826aa0a44519a9cc",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/bootstrap.sh",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/bootstrap.sh",
+      "source_sha256": "dcedb1b38f1a49fe9faaf792c4fde9f5dd20f2c152cc70dbf5222a17596ad638",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/build_openssl.sh",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/build_openssl.sh",
+      "source_sha256": "6ee04bf081d2774b95e7f6a7f7c022a00c990c623cee636de1358f34a548b8dd",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/node_transport.mjs",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/node_transport.mjs",
+      "source_sha256": "aeb55992a7aef66afdd5925dff54ef1be31db2118227cbdc03ece588105a4ae8",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/runner.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/runner.py",
+      "source_sha256": "cafc73fb853cb630d4b0e51298caf77aa493ddfbb5e39827ac47299f15d832d1",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/private-pki-lab/validate_output.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/private-pki-lab/validate_output.py",
+      "source_sha256": "5f04d0ffb9ebb293448cdb58c700b3438d9b6967176a42abea9bc8af731a28e7",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/README.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/README.md",
+      "source_sha256": "5beac9290c0c5664e72458f75be0f4ca566f795480e4fbab1d94426455c10c54",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/SOURCE-PROVENANCE.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/SOURCE-PROVENANCE.json",
+      "source_sha256": "f3cf3795f9ab2b6a340745925b148b0ef0dec6478e195c963d092eeef517a3e8",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/TransportClient.java",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/TransportClient.java",
+      "source_sha256": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/bootstrap.sh",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/bootstrap.sh",
+      "source_sha256": "552a191d962404b372360db18f7f64e99c6af566b742f110f33fb334f5c5d23b",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/cohort.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/cohort.json",
+      "source_sha256": "6c019ae6b8bdc6d3d06e4735170dad42cadd823e698287ff29f00aac3e0d1706",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/go-release.json",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/go-release.json",
+      "source_sha256": "d84d5366bf5cd709cd78fcdc7ae844f36ad066c4e608b50a6daf7e6803f9d94d",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/go.mod",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/go.mod",
+      "source_sha256": "6d7f1583c5524b764806a5b83cfb8dc39685fdace0f240453e90568584071788",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/go.sum",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/go.sum",
+      "source_sha256": "6184efde48a3053a9ac99d80aa3709071979585108b182ef17463500fa0be91f",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/go_client.go",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/go_client.go",
+      "source_sha256": "5d0d2dbf02a58e8082efd2f64b8c836bb57455c4233983f2ae3b9c4a344af657",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/python_client.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/python_client.py",
+      "source_sha256": "4978fc0d0a0dc78536c9b420c73e9410690c8211e9ce711b4329624f65a62a2a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/requirements.lock",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/requirements.lock",
+      "source_sha256": "c385431b98f41691c26c848ca069a03064c4c0c708eeb35dfccdf13ca3d2a628",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/runner.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/runner.py",
+      "source_sha256": "bc5131f430c7c237a7f0fe279940c3a57d873a8341ce073b0371c5efed3e0aa8",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "reproducibility/runtime-matrix-v2/test_observer.py",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/reproducibility/runtime-matrix-v2/test_observer.py",
+      "source_sha256": "1340093a0c6ae798a2c70ed8c82e93f1df12e6c130b73e3cf00264bebee898a6",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "LICENSE",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/LICENSE",
+      "source_sha256": "66295c762c4cb63dce8fff7693b4be18d436119d01275dfa51513e606bebb633",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "DATA-LICENSE-CC-BY-4.0.md",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/DATA-LICENSE-CC-BY-4.0.md",
+      "source_sha256": "6de427908e83afd98b1e9fd2121850b607cf6e5e344a7f76f86c02f630c5d5f9",
+      "transformation": "Documentation updated for combined release scope; licence terms retained"
+    },
+    {
+      "destination": "THIRD-PARTY-NOTICES.txt",
+      "source": "pki-pqc-product-client-intake-clean/release-candidate-v31/public-export/THIRD-PARTY-NOTICES.txt",
+      "source_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+      "transformation": "Documentation updated for combined release scope; licence terms retained"
+    },
+    {
+      "destination": "slides/PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
+      "source": "PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
+      "source_sha256": "c2df893b4eeac5e87c625449d11b2c35aebfd691e81f224a8fcda4cce5d6b078",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/summary.json",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/summary.json",
+      "source_sha256": "494e4898f49580e0c3712813ea5adb93837a89fa3d4dcb82b38dacb517bd78f7",
+      "transformation": "Allowlisted aggregate fields only"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/authority-url-comparison.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/authority-url-comparison.csv",
+      "source_sha256": "fdd8ff87cf70c15693be6a35c4ad5c32d56e02c944f07ccfab87c0bf25dfd202",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/authorization-algorithm-advertisements.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/authorization-algorithm-advertisements.csv",
+      "source_sha256": "2d0ed2f743245b86f967f82c4b223311226f4860920b686de77252de2f1dad1a",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/registry-strata.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/registry-strata.csv",
+      "source_sha256": "2ecb66de6163cfa9768f434875753f07db888e5d20d3ca3000c7853d35cc15a0",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/resource-issuer-discordance.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/resource-issuer-discordance.csv",
+      "source_sha256": "30ff798f34291bc9790c5932e42180053b5d9baf82a333eace5446d6d7af3945",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/tls-outcomes.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/tls-outcomes.csv",
+      "source_sha256": "723c306a98fa7e7d8b434eb284942519718409a87f2a67d74fd42fff8e813005",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/tls-profiles.csv",
+      "source": "pki-pqc-product-client-intake-clean/data/full-registry/2026-10-16/results/tls-profiles.csv",
+      "source_sha256": "d43ed90c6b2619a9ceed37088ddac3c4a951199c0a57e742d7179d4714f82fbb",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "destination": "data/mcp-census-2026-10/network-attribution-aggregates.json",
+      "source": "pki-pqc-scientific-signoff-v7-partE/data/terminator-attribution/20261020T231944Z/summary.json",
+      "source_sha256": "f26e2c38ba49077d4c6b7f73cd9a68d4c8306c1a1b066957f4037afff29fe393",
+      "transformation": "Allowlisted aggregate fields only; omit local commands and peer identifiers"
+    },
+    {
+      "destination": "data/agent-cards-2026-10/summary.json",
+      "source": "pki-pqc-product-client-intake-clean/research/agent-card-vm-partial-2026-10-20/verification/screened-hosts.csv",
+      "source_sha256": "2207675d7fbbf90b4c1f95d3d2695c210aa6a08b229c425a486b01ce0a2195ce",
+      "transformation": "Recompute aggregates over retained hosts; no hostnames or raw keys exported"
+    },
+    {
+      "destination": "data/agent-cards-2026-10/summary.json",
+      "source": "pki-pqc-product-client-intake-clean/research/agent-card-vm-partial-2026-10-20/verification/signature-verification.csv",
+      "source_sha256": "c330fd5ed4d5f4859f6f1e4e6307dd78d3c6a7becb668287133d2f960741db86",
+      "transformation": "Recompute aggregates over retained hosts; no hostnames or raw keys exported"
+    },
+    {
+      "destination": "findings/CLIENT-CONFIGURATIONS.md",
+      "source": "hosted-mcp-lab-20261016/docs/final-report.md",
+      "source_sha256": "c843c0790482b1075949dedef9e9afd25b69e61d98bcab5f06e44064fe29007d",
+      "transformation": "Summarized exact configurations, results and limitations; operator identifiers and raw logs omitted"
+    },
+    {
+      "destination": "findings/CLIENT-CONFIGURATIONS.md",
+      "source": "pqc-client-lab-20261016/export/product-client-results.md",
+      "source_sha256": "ff69a3b00b3f6cb24e9f065bee383d98c62c8420623a7b1651ec097b5218e776",
+      "transformation": "Summarized exact configurations, results and limitations; operator identifiers and raw logs omitted"
+    },
+    {
+      "destination": "findings/CLIENT-CONFIGURATIONS.md",
+      "source": "pki-pqc-product-client-intake-clean/research/scientific-signoff-v7.md",
+      "source_sha256": "be12e886bdc98af093c6ee25757e2362f5e6d3f602beb559547ebb6ffe1f5bfd",
+      "transformation": "Summarized exact configurations, results and limitations; operator identifiers and raw logs omitted"
+    },
+    {
+      "destination": "findings/CLIENT-CONFIGURATIONS.md",
+      "source": "PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
+      "source_sha256": "c2df893b4eeac5e87c625449d11b2c35aebfd691e81f224a8fcda4cce5d6b078",
+      "transformation": "Summarized exact configurations, results and limitations; operator identifiers and raw logs omitted"
+    }
+  ]
+}

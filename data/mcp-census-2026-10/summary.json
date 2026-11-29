@@ -1,0 +1,487 @@
+{
+  "authority_url_comparison": [
+    {
+      "accounted": 4739,
+      "attempted": 4512,
+      "classical": 1088,
+      "classical_tls12_generic_ecdh": 53,
+      "eligible": 4739,
+      "hybrid": 3221,
+      "hybrid_over_eligible": 0.6796792572272632,
+      "hybrid_over_verified": 0.7475052216291483,
+      "original_analyzer_other_group": 53,
+      "other_group": 0,
+      "population": "primary_https_authorities",
+      "profile": "reference-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 430,
+      "verified": 4309
+    },
+    {
+      "accounted": 4701,
+      "attempted": 4475,
+      "classical": 1078,
+      "classical_tls12_generic_ecdh": 53,
+      "eligible": 4701,
+      "hybrid": 3195,
+      "hybrid_over_eligible": 0.6796426292278238,
+      "hybrid_over_verified": 0.7477182307512287,
+      "original_analyzer_other_group": 53,
+      "other_group": 0,
+      "population": "application_https_authorities",
+      "profile": "reference-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 428,
+      "verified": 4273
+    },
+    {
+      "accounted": 6429,
+      "attempted": 6196,
+      "classical": 1235,
+      "classical_tls12_generic_ecdh": 56,
+      "eligible": 6429,
+      "hybrid": 4755,
+      "hybrid_over_eligible": 0.7396173588427438,
+      "hybrid_over_verified": 0.7938230383973289,
+      "original_analyzer_other_group": 56,
+      "other_group": 0,
+      "population": "application_https_url_projection",
+      "profile": "reference-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 439,
+      "verified": 5990
+    },
+    {
+      "accounted": 4739,
+      "attempted": 4512,
+      "classical": 1014,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4739,
+      "hybrid": 3219,
+      "hybrid_over_eligible": 0.6792572272631356,
+      "hybrid_over_verified": 0.7604535790219702,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "primary_https_authorities",
+      "profile": "tls13-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 506,
+      "verified": 4233
+    },
+    {
+      "accounted": 4701,
+      "attempted": 4475,
+      "classical": 1006,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4701,
+      "hybrid": 3193,
+      "hybrid_over_eligible": 0.6792171878323761,
+      "hybrid_over_verified": 0.7604191474160514,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "application_https_authorities",
+      "profile": "tls13-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 502,
+      "verified": 4199
+    },
+    {
+      "accounted": 6429,
+      "attempted": 6196,
+      "classical": 1155,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 6429,
+      "hybrid": 4753,
+      "hybrid_over_eligible": 0.7393062684709908,
+      "hybrid_over_verified": 0.8045023696682464,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "application_https_url_projection",
+      "profile": "tls13-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 521,
+      "verified": 5908
+    },
+    {
+      "accounted": 4739,
+      "attempted": 4511,
+      "classical": 0,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4739,
+      "hybrid": 3216,
+      "hybrid_over_eligible": 0.6786241823169445,
+      "hybrid_over_verified": 1.0,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "primary_https_authorities",
+      "profile": "tls13-hybrid",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 1523,
+      "verified": 3216
+    },
+    {
+      "accounted": 4701,
+      "attempted": 4474,
+      "classical": 0,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4701,
+      "hybrid": 3190,
+      "hybrid_over_eligible": 0.6785790257392045,
+      "hybrid_over_verified": 1.0,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "application_https_authorities",
+      "profile": "tls13-hybrid",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 1511,
+      "verified": 3190
+    },
+    {
+      "accounted": 6429,
+      "attempted": 6195,
+      "classical": 0,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 6429,
+      "hybrid": 4750,
+      "hybrid_over_eligible": 0.7388396329133613,
+      "hybrid_over_verified": 1.0,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "population": "application_https_url_projection",
+      "profile": "tls13-hybrid",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 1679,
+      "verified": 4750
+    }
+  ],
+  "authorization": {
+    "authorities_of_shared_exact_issuer_entries": 33,
+    "distinct_bound_dependency_authorities": 1227,
+    "distinct_exact_issuers": 1163,
+    "resource_exact_issuer_pairs": 2405,
+    "resources_with_admitted_exact_prm_and_exact_as_binding": 2402,
+    "resources_with_exact_prm_issuer_advertisement": 2473,
+    "same_authority_distinct_path_issuer_sets_including_empty": 37,
+    "same_authority_distinct_paths_and_positive_issuer_sets": 2,
+    "shared_dependency_authorities": 40,
+    "shared_exact_issuer_entries": 33,
+    "unique_exact_issuer_match_as_documents": 1493,
+    "unique_exact_issuer_match_as_documents_with_any_signing_field_value": 414,
+    "unique_exact_issuer_match_as_documents_without_signing_field_value": 1079,
+    "unique_parsed_as_documents": 1558
+  },
+  "authorization_concentration": [
+    {
+      "bindings": 2405,
+      "dependencies": 1163,
+      "distinct_resources": 2402,
+      "kind": "exact_issuer",
+      "scope": "all_bindings",
+      "top_dependencies_for_half_bindings": 3,
+      "top_dependencies_for_half_distinct_resources": 3,
+      "unit": "resource_url"
+    },
+    {
+      "bindings": 1169,
+      "dependencies": 1163,
+      "distinct_resources": 1155,
+      "kind": "exact_issuer",
+      "scope": "all_bindings",
+      "top_dependencies_for_half_bindings": 579,
+      "top_dependencies_for_half_distinct_resources": 578,
+      "unit": "distinct_resource_authority"
+    },
+    {
+      "bindings": 394,
+      "dependencies": 334,
+      "distinct_resources": 393,
+      "kind": "exact_issuer",
+      "scope": "cross_authority_bindings",
+      "top_dependencies_for_half_bindings": 137,
+      "top_dependencies_for_half_distinct_resources": 137,
+      "unit": "resource_url"
+    },
+    {
+      "bindings": 340,
+      "dependencies": 334,
+      "distinct_resources": 329,
+      "kind": "exact_issuer",
+      "scope": "cross_authority_bindings",
+      "top_dependencies_for_half_bindings": 164,
+      "top_dependencies_for_half_distinct_resources": 165,
+      "unit": "distinct_resource_authority"
+    },
+    {
+      "bindings": 2507,
+      "dependencies": 1227,
+      "distinct_resources": 2402,
+      "kind": "dependency_authority",
+      "scope": "all_bindings",
+      "top_dependencies_for_half_bindings": 9,
+      "top_dependencies_for_half_distinct_resources": 4,
+      "unit": "resource_url"
+    },
+    {
+      "bindings": 1240,
+      "dependencies": 1227,
+      "distinct_resources": 1155,
+      "kind": "dependency_authority",
+      "scope": "all_bindings",
+      "top_dependencies_for_half_bindings": 607,
+      "top_dependencies_for_half_distinct_resources": 591,
+      "unit": "distinct_resource_authority"
+    },
+    {
+      "bindings": 489,
+      "dependencies": 392,
+      "distinct_resources": 444,
+      "kind": "dependency_authority",
+      "scope": "cross_authority_bindings",
+      "top_dependencies_for_half_bindings": 148,
+      "top_dependencies_for_half_distinct_resources": 151,
+      "unit": "resource_url"
+    },
+    {
+      "bindings": 405,
+      "dependencies": 392,
+      "distinct_resources": 380,
+      "kind": "dependency_authority",
+      "scope": "cross_authority_bindings",
+      "top_dependencies_for_half_bindings": 190,
+      "top_dependencies_for_half_distinct_resources": 184,
+      "unit": "distinct_resource_authority"
+    }
+  ],
+  "certificates": {
+    "counts": {
+      "distinct_consumed_pem_blobs": 3604,
+      "eligible_primary_https_authorities": 4739,
+      "primary_authorities_with_repeat_terminal_attempts": 374,
+      "profiled_leaf_certificates": 4309,
+      "reference_default_terminal_attempts": 5113,
+      "unique_leaf_certificates": 3604,
+      "unique_spki_public_keys": 3577,
+      "verified_reference_default_observations": 4309
+    },
+    "excluded_or_unknown_counts": {
+      "latest_reference_default_not_verified": 430
+    },
+    "leaf_certificate_signature_algorithm_counts": {
+      "ecdsa-with-SHA256": 1598,
+      "ecdsa-with-SHA384": 1242,
+      "sha256WithRSAEncryption": 1461,
+      "sha384WithRSAEncryption": 8
+    },
+    "leaf_public_key_algorithm_counts": {
+      "id-ecPublicKey": 2853,
+      "rsaEncryption": 1456
+    },
+    "leaf_public_key_bit_counts": {
+      "2048": 1385,
+      "256": 2846,
+      "3072": 5,
+      "384": 7,
+      "4096": 66
+    },
+    "validity_at_observation_counts": {
+      "within_observed_validity_interval": 4309
+    }
+  },
+  "denominators": {
+    "additional_tls_only_authorities": 38,
+    "all_application_url_results": 6431,
+    "application_https_authorities": 4701,
+    "https_url_mappings": 6429,
+    "primary_https_authorities": 4739,
+    "safe_https_resource_results": 6424
+  },
+  "evidence_dates": [
+    "2026-10-16",
+    "2026-10-17"
+  ],
+  "http": {
+    "body_incomplete_records": 3,
+    "body_truncated_records": 2,
+    "bounded_discovery_complete": {
+      "False": 553,
+      "True": 5878
+    },
+    "confirmed_records_by_adapter": {
+      "initialize": 2870,
+      "server/discover": 276
+    },
+    "confirmed_url_count": 3146,
+    "graph_complete": {
+      "False": 6431
+    },
+    "omission_reasons": {
+      "https_post_downgrade_not_followed": 6,
+      "non_string_identifier": 1,
+      "post_redirect_method_ambiguous": 40,
+      "redirect_hop_cap": 1,
+      "redirect_missing_or_unsafe_location": 5,
+      "source_binding_untrusted": 2236
+    },
+    "url_true_facets": {
+      "authentication_challenge": 1510,
+      "authentication_or_access_gated": 1896,
+      "http_reachable": 5959,
+      "inaccessible": 472,
+      "mcp_confirmed": 3146,
+      "protocol_error": 2069,
+      "unresolved": 553
+    }
+  },
+  "limitations": [
+    "Frozen declared-remote candidate census; not ecosystem prevalence or traffic.",
+    "URL projections repeat authority TLS observations. The comparison authority population excludes additional TLS-only authorities.",
+    "Attempted means collector attempted=true; DNS-rejected cells remain accounted unknowns.",
+    "Issuer and dependency counts describe exact-bound metadata advertisements, not executed OAuth flows, ownership or vulnerability.",
+    "Same-profile peer measurements can differ in time and IP. Distinct authority pairs are directed and deduplicated separately from exact URL/issuer pairs.",
+    "Verified reference TLS 1.2 generic ECDH is classical; original_analyzer_other_group retains the original analyzer bin. Raw group-name differences across TLS versions do not establish different named curves.",
+    "Official and visitor fields are registry descriptors; visitor estimates are not measured traffic.",
+    "No independent packet capture is available. Certificate identity is separate from negotiated key exchange."
+  ],
+  "measurement_completion": {
+    "stage": "full",
+    "status": "completed_bounded_work",
+    "timestamp": "2026-10-17T01:10:11.089553+00:00"
+  },
+  "resource_issuer_discordance": [
+    {
+      "any_group_difference": 55,
+      "comparable": 394,
+      "different_tls_protocol": 7,
+      "eligible_cross_authority_pairs": 394,
+      "generic_tls12_ecdh_in_pair": 10,
+      "named_curve_hybrid_classical_difference": 49,
+      "profile": "reference-default",
+      "resource_classical_issuer_hybrid": 39,
+      "resource_hybrid_issuer_classical": 12,
+      "same_group": 339,
+      "unavailable": 0,
+      "unit": "resource_url_exact_issuer_pair"
+    },
+    {
+      "any_group_difference": 53,
+      "comparable": 330,
+      "different_tls_protocol": 5,
+      "eligible_cross_authority_pairs": 330,
+      "generic_tls12_ecdh_in_pair": 8,
+      "named_curve_hybrid_classical_difference": 49,
+      "profile": "reference-default",
+      "resource_classical_issuer_hybrid": 39,
+      "resource_hybrid_issuer_classical": 12,
+      "same_group": 277,
+      "unavailable": 0,
+      "unit": "directed_resource_issuer_authority_pair"
+    },
+    {
+      "any_group_difference": 52,
+      "comparable": 382,
+      "different_tls_protocol": 0,
+      "eligible_cross_authority_pairs": 394,
+      "generic_tls12_ecdh_in_pair": 0,
+      "named_curve_hybrid_classical_difference": 52,
+      "profile": "tls13-default",
+      "resource_classical_issuer_hybrid": 39,
+      "resource_hybrid_issuer_classical": 13,
+      "same_group": 330,
+      "unavailable": 12,
+      "unit": "resource_url_exact_issuer_pair"
+    },
+    {
+      "any_group_difference": 52,
+      "comparable": 320,
+      "different_tls_protocol": 0,
+      "eligible_cross_authority_pairs": 330,
+      "generic_tls12_ecdh_in_pair": 0,
+      "named_curve_hybrid_classical_difference": 52,
+      "profile": "tls13-default",
+      "resource_classical_issuer_hybrid": 39,
+      "resource_hybrid_issuer_classical": 13,
+      "same_group": 268,
+      "unavailable": 10,
+      "unit": "directed_resource_issuer_authority_pair"
+    },
+    {
+      "any_group_difference": 0,
+      "comparable": 256,
+      "different_tls_protocol": 0,
+      "eligible_cross_authority_pairs": 394,
+      "generic_tls12_ecdh_in_pair": 0,
+      "named_curve_hybrid_classical_difference": 0,
+      "profile": "tls13-hybrid",
+      "resource_classical_issuer_hybrid": 0,
+      "resource_hybrid_issuer_classical": 0,
+      "same_group": 256,
+      "unavailable": 138,
+      "unit": "resource_url_exact_issuer_pair"
+    },
+    {
+      "any_group_difference": 0,
+      "comparable": 217,
+      "different_tls_protocol": 0,
+      "eligible_cross_authority_pairs": 330,
+      "generic_tls12_ecdh_in_pair": 0,
+      "named_curve_hybrid_classical_difference": 0,
+      "profile": "tls13-hybrid",
+      "resource_classical_issuer_hybrid": 0,
+      "resource_hybrid_issuer_classical": 0,
+      "same_group": 217,
+      "unavailable": 113,
+      "unit": "directed_resource_issuer_authority_pair"
+    }
+  ],
+  "scope": "Aggregate projection of the reviewed census; raw observations are excluded.",
+  "tls_profiles": [
+    {
+      "accounted": 4739,
+      "attempted": 4512,
+      "classical": 1088,
+      "classical_tls12_generic_ecdh": 53,
+      "eligible": 4739,
+      "hybrid": 3221,
+      "hybrid_over_eligible": 0.6796792572272632,
+      "hybrid_over_verified": 0.7475052216291483,
+      "original_analyzer_other_group": 53,
+      "other_group": 0,
+      "profile": "reference-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 430,
+      "verified": 4309
+    },
+    {
+      "accounted": 4739,
+      "attempted": 4512,
+      "classical": 1014,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4739,
+      "hybrid": 3219,
+      "hybrid_over_eligible": 0.6792572272631356,
+      "hybrid_over_verified": 0.7604535790219702,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "profile": "tls13-default",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 506,
+      "verified": 4233
+    },
+    {
+      "accounted": 4739,
+      "attempted": 4511,
+      "classical": 0,
+      "classical_tls12_generic_ecdh": 0,
+      "eligible": 4739,
+      "hybrid": 3216,
+      "hybrid_over_eligible": 0.6786241823169445,
+      "hybrid_over_verified": 1.0,
+      "original_analyzer_other_group": 0,
+      "other_group": 0,
+      "profile": "tls13-hybrid",
+      "unknown_group": 0,
+      "unknown_or_not_verified": 1523,
+      "verified": 3216
+    }
+  ]
+}

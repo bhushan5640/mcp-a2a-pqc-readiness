@@ -1,0 +1,72 @@
+{
+  "source_checkpoint": "e606a162c265cfeb37bc3ad70c1860c7e4727a9f",
+  "source_files": [
+    {
+      "original_filename": "scripts/runtime_matrix_v2/runner.py",
+      "source_sha256_at_checkpoint": "cf7b8a82fef6a1586803bbbec721f8d3f81a1948df96f48c867e2ffdae8eaea0",
+      "packaged_sha256": "bc5131f430c7c237a7f0fe279940c3a57d873a8341ce073b0371c5efed3e0aa8",
+      "package_adaptation": true
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/python_client.py",
+      "source_sha256_at_checkpoint": "4978fc0d0a0dc78536c9b420c73e9410690c8211e9ce711b4329624f65a62a2a",
+      "packaged_sha256": "4978fc0d0a0dc78536c9b420c73e9410690c8211e9ce711b4329624f65a62a2a",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/go_client.go",
+      "source_sha256_at_checkpoint": "5d0d2dbf02a58e8082efd2f64b8c836bb57455c4233983f2ae3b9c4a344af657",
+      "packaged_sha256": "5d0d2dbf02a58e8082efd2f64b8c836bb57455c4233983f2ae3b9c4a344af657",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/TransportClient.java",
+      "source_sha256_at_checkpoint": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c",
+      "packaged_sha256": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/test_observer.py",
+      "source_sha256_at_checkpoint": "1340093a0c6ae798a2c70ed8c82e93f1df12e6c130b73e3cf00264bebee898a6",
+      "packaged_sha256": "1340093a0c6ae798a2c70ed8c82e93f1df12e6c130b73e3cf00264bebee898a6",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/bootstrap.sh",
+      "source_sha256_at_checkpoint": "56785611b299bb367c04d24a003630b7339e3a5dd8f476382e0990f169c51564",
+      "packaged_sha256": "552a191d962404b372360db18f7f64e99c6af566b742f110f33fb334f5c5d23b",
+      "package_adaptation": true
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/requirements.lock",
+      "source_sha256_at_checkpoint": "c385431b98f41691c26c848ca069a03064c4c0c708eeb35dfccdf13ca3d2a628",
+      "packaged_sha256": "c385431b98f41691c26c848ca069a03064c4c0c708eeb35dfccdf13ca3d2a628",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/go.mod",
+      "source_sha256_at_checkpoint": "6d7f1583c5524b764806a5b83cfb8dc39685fdace0f240453e90568584071788",
+      "packaged_sha256": "6d7f1583c5524b764806a5b83cfb8dc39685fdace0f240453e90568584071788",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/go.sum",
+      "source_sha256_at_checkpoint": "6184efde48a3053a9ac99d80aa3709071979585108b182ef17463500fa0be91f",
+      "packaged_sha256": "6184efde48a3053a9ac99d80aa3709071979585108b182ef17463500fa0be91f",
+      "package_adaptation": false
+    },
+    {
+      "original_filename": "scripts/runtime_matrix_v2/go-release.json",
+      "source_sha256_at_checkpoint": "d84d5366bf5cd709cd78fcdc7ae844f36ad066c4e608b50a6daf7e6803f9d94d",
+      "packaged_sha256": "d84d5366bf5cd709cd78fcdc7ae844f36ad066c4e608b50a6daf7e6803f9d94d",
+      "package_adaptation": false
+    }
+  ],
+  "adaptations": [
+    "runner.py: packaged client paths, bundled sanitized cohort path, and explicit --public flag; default is owned controls only.",
+    "bootstrap.sh: package-relative paths and RUNTIME_PUBLIC=1 dispatch gate.",
+    "cohort.json: only 10 frozen MCP URLs and 3 frozen A2A URLs; record locators and source-plan prose omitted."
+  ],
+  "measurement_logic_changes": false,
+  "export_status": "included after independent scientific review and package-owned smoke validation"
+}

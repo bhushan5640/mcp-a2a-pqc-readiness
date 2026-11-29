@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-10-16",
+  "first_method": "server/discover",
+  "frozen_source_sha256": {
+    "reproducibility/runtime-matrix-v2/TransportClient.java": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c",
+    "reproducibility/runtime-matrix-v2/runner.py": "bc5131f430c7c237a7f0fe279940c3a57d873a8341ce073b0371c5efed3e0aa8"
+  },
+  "openssl_fixture": {
+    "source_sha256": "a8c0d28a529ca480f9f36cf5792e2cd21984552a3c8e4aa11a24aa31aeac98e8",
+    "version": "3.5.7"
+  },
+  "protocol": "2026-07-28",
+  "request_budget": {
+    "per_runtime": 10,
+    "redirects": 0,
+    "retries": 0,
+    "total": 20
+  },
+  "runtimes": {
+    "jdk25": {
+      "archive_sha256": "dbb698396d478e7fa2b1e50f4103324b2a99b90569ee27c33f2261f9215cf41e",
+      "archive_url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jdk_x64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "build": "25.0.4.1+1",
+      "provider": "SunJSSE",
+      "provider_version": "25",
+      "release_published_at": "2026-08-19T14:49:26Z",
+      "release_stage": "GA",
+      "release_url": "https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.4.1%2B1",
+      "runtime_version": "25.0.4.1+1-LTS",
+      "vendor": "Eclipse Adoptium"
+    },
+    "jdk27": {
+      "archive_sha256": "1cf69a4848ffb728b3b260dfd45206a51566ab571a02a30092271d4c580bccbc",
+      "archive_url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jdk_x64_linux_hotspot_27_35.tar.gz",
+      "build": "27+35",
+      "provider": "SunJSSE",
+      "provider_version": "27",
+      "release_published_at": "2026-09-21T10:22:53Z",
+      "release_stage": "GA",
+      "release_url": "https://github.com/adoptium/temurin27-binaries/releases/tag/jdk-27%2B35",
+      "runtime_version": "27+35",
+      "vendor": "Eclipse Adoptium"
+    }
+  },
+  "schema_version": 1,
+  "sdk": null,
+  "transport": "same frozen v2 java.net.http.HttpClient"
+}

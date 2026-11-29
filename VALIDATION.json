@@ -1,0 +1,86 @@
+{
+  "checks": {
+    "agent_card_aggregate_recomputation": {
+      "flagged_control_hosts": 283,
+      "passed": true,
+      "raw_jcs_valid_hosts": 7,
+      "retained_hosts": 1039,
+      "signed_hosts": 26
+    },
+    "baseline_as_aggregate_arithmetic": {
+      "passed": true
+    },
+    "baseline_node_summary": {
+      "authorities": 10,
+      "observations": 30,
+      "passed": true
+    },
+    "baseline_tls_summary": {
+      "authorities": 251,
+      "classical": 48,
+      "hybrid": 192,
+      "passed": true,
+      "unknown": 11
+    },
+    "existing_retest_note": {
+      "byte_for_byte_preserved": true
+    },
+    "full_census_csv_source_hashes": {
+      "files_verified": 6,
+      "passed": true
+    },
+    "local_markdown_links": {
+      "broken_links": 0,
+      "passed": true
+    },
+    "manual_export_review": {
+      "absolute_local_paths": 0,
+      "operator_hostnames": 0,
+      "private_key_blocks": 0,
+      "private_repository_links": 0
+    },
+    "original_candidate_manifest": {
+      "members_verified": 68,
+      "passed": true
+    },
+    "pdf": {
+      "embedded_attachments": 0,
+      "pages": 29,
+      "repository_link_present": true,
+      "title_and_sources_pages_rendered_and_inspected": true,
+      "unchanged_from_original": true
+    },
+    "release_integrity_and_aggregate_verifier": {
+      "manifest_members": 71,
+      "passed": true
+    },
+    "secret_scan": {
+      "extracted_pdf_text_scanned": true,
+      "findings": 0,
+      "passed": true,
+      "tool": "gitleaks"
+    },
+    "syntax": {
+      "passed": true,
+      "python_sources": 9,
+      "shell_scripts": 4
+    },
+    "wire_observer_regression_tests": {
+      "passed": true,
+      "tests": 11
+    }
+  },
+  "limitations": [
+    "Pattern-based secret scanning complements explicit file selection; it is not proof of the absence of all sensitive information.",
+    "Hashes and arithmetic checks do not independently revalidate historical scientific claims."
+  ],
+  "not_rerun": [
+    "Linux bootstrap installations and client compilation",
+    "Owned cryptographic policy lab requiring pinned dependencies",
+    "Live network measurements",
+    "Historical raw-evidence reanalysis"
+  ],
+  "passed": true,
+  "release_date": "2026-11-29",
+  "scope": "Offline release packaging, integrity, arithmetic, syntax and privacy checks; not a fresh scientific review or new measurement run"
+}

@@ -1,0 +1,34 @@
+{
+  "evidence_date": "2026-10-20",
+  "invalid_hosts": 4,
+  "limits": [
+    "Host counts are not operators or ecosystem prevalence.",
+    "Flagged controls remain in the denominator.",
+    "Mathematical signature validity does not establish provider identity.",
+    "Raw cards, host lists, key material and signatures are not distributed."
+  ],
+  "no_resolved_key_hosts": 15,
+  "parsed_hosts_before_control_exclusion": 1042,
+  "population": "Partial CT/Tranco host frame; no operator deduplication",
+  "raw_jcs_valid_entries": 8,
+  "raw_jcs_valid_hosts": 7,
+  "retained_control_classes": {
+    "control_200_other_body": 20,
+    "control_404": 756,
+    "control_other_status": 43,
+    "redirect_not_followed": 205,
+    "unknown": 15
+  },
+  "retained_flagged_controls": 283,
+  "retained_hosts": 1039,
+  "retained_signature_entries": 32,
+  "same_body_catchall_excluded": 3,
+  "sdk_projection_valid_additional_hosts": 0,
+  "sdk_projection_valid_entries": 1,
+  "signature_entries_by_algorithm": {
+    "ES256": 14,
+    "EdDSA": 17,
+    "RS256": 1
+  },
+  "signed_retained_hosts": 26
+}

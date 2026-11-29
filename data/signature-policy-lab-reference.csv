@@ -1,0 +1,12 @@
+case,sdk_allow_classical,sdk_allow_classical_and_pq,sdk_allow_pq_only,local_any_supported_valid,local_require_pq,local_require_both
+classical_only_valid,True,True,False,True,False,False
+pq_only_valid,False,False,False,True,True,False
+both_valid_classical_first,True,True,False,True,True,True
+both_valid_pq_first,True,True,False,True,True,True
+classical_valid_pq_invalid,True,True,False,True,False,False
+pq_valid_classical_invalid,False,False,False,True,True,False
+both_invalid,False,False,False,False,False,False
+all_signatures_stripped,False,False,False,False,False,False
+pq_signature_stripped,True,True,False,True,False,False
+classical_signature_stripped,False,False,False,True,True,False
+payload_tampered,False,False,False,False,False,False

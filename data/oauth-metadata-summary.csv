@@ -1,0 +1,22 @@
+metric,count,denominator,interpretation
+selected_mcp_resource_urls,193,193,One deterministic selected resource URL per authority
+resource_present_PRM_documents,91,193,Retrieved resource metadata documents
+candidate_chains,88,91,Advertised candidate resource-to-issuer chains
+Tier_A_binding_checked_chains,66,88,Exact resource and issuer binding checks passed in same chain
+Tier_A_binding_checked_resources,65,91,Resources with at least one Tier A chain
+Tier_A_cross_authority_resources,21,65,Binding-checked resources declaring an issuer on another authority
+Tier_A_cross_authority_chain_pairs,22,66,Binding-checked cross-authority issuer comparisons
+Tier_B_unresolved_chains,22,88,Unresolved candidates excluded from binding-checked comparisons
+unique_2xx_JSON_authorization_server_documents,109,210,Retrieved JSON metadata documents from verified source set
+exact_issuer_documents,104,109,Issuer values exactly matched expected issuer strings
+exact_issuer_URI_strings,80,104,Distinct exact issuer URI strings; not operator counts
+TLS_core_authorities,123,131,Authorities in core diagnostic TLS cohort
+TLS_optional_only_authorities,8,131,Authorities in optional-only diagnostic TLS cohort
+dpop_signing_alg_values_supported_present_documents,9,104,Field presence in exact issuer documents
+id_token_signing_alg_values_supported_present_documents,26,104,Field presence in exact issuer documents
+request_object_signing_alg_values_supported_present_documents,0,104,Field presence in exact issuer documents
+token_endpoint_auth_signing_alg_values_supported_present_documents,13,104,Field presence in exact issuer documents
+dpop_signing_alg_values_supported_missing_unknown_documents,95,104,Missing means unknown
+id_token_signing_alg_values_supported_missing_unknown_documents,78,104,Missing means unknown
+request_object_signing_alg_values_supported_missing_unknown_documents,104,104,Missing means unknown
+token_endpoint_auth_signing_alg_values_supported_missing_unknown_documents,91,104,Missing means unknown

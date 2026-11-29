@@ -1,0 +1,56 @@
+{
+  "adaptations": [
+    "Use the already reviewed package-relative V2 runtime runner and cohort, whose original/packaged hashes are documented separately.",
+    "Configuration verifies hashes of the actual packaged runtime runner and Java transport instead of an unavailable private plan.",
+    "Translate the original controls-only switch to the reviewed packaged runner default; --public remains explicit.",
+    "Replace the workflow-only dispatch check with --public plus JAVA_V3_PUBLIC=1; bootstrap still runs both owned panels before public dispatch.",
+    "Use package-relative bootstrap paths; runtime archive and OpenSSL source checksums remain unchanged."
+  ],
+  "dependency_pin_boundary": "JDK archives and OpenSSL source are SHA-256 pinned. System build/capture packages use distribution repositories and are not bit-for-bit pinned; the bootstrap records installed environment versions. No bit-reproducible container claim.",
+  "inherited_runtime_source_provenance": "../runtime-matrix-v2/SOURCE-PROVENANCE.json",
+  "measurement_logic_changes": false,
+  "original_measurement_frozen_source_sha256": {
+    "research/runtime-matrix-v2-plan.json": "4780dca92a843ffe157e9c0bd7f4fba44ef9f4e55dd0c1b154373002318b5ed3",
+    "scripts/runtime_matrix_v2/TransportClient.java": "33baf407f3d93d4c8681b84c76d5780ad576bf4fb0d1433329194f2ec170537c",
+    "scripts/runtime_matrix_v2/runner.py": "cf7b8a82fef6a1586803bbbec721f8d3f81a1948df96f48c867e2ffdae8eaea0"
+  },
+  "packaged_files": [
+    {
+      "bytes": 2282,
+      "path": "README.md",
+      "sha256": "4847029893eddd43529aff71d26f1f0a43367ca6f124bc6bad74de935a6352a9"
+    },
+    {
+      "bytes": 3156,
+      "path": "bootstrap.sh",
+      "sha256": "0fb5d7f3c5b9daa29d107dd6e1e6a42ff2cdd3fad76d5a3a6b83560f4ec82e4a"
+    },
+    {
+      "bytes": 1957,
+      "path": "config.json",
+      "sha256": "2fd83b5a36d29c84dfd9d30b5c3560c8dbe829724ba5191b602308620e2acae3"
+    },
+    {
+      "bytes": 3890,
+      "path": "runner.py",
+      "sha256": "a17a5476ae9d96eee2697d3df760a356ac6bf82ba7c137066c77526f1c9f4cd1"
+    }
+  ],
+  "source_files": [
+    {
+      "purpose": "package-relative adaptation",
+      "source_filename": "scripts/java_v3/runner.py",
+      "source_sha256": "ff05e6af854e93a889bd862b3e4fa02f592480b06c85287c4a644867572b1cc5"
+    },
+    {
+      "purpose": "package-relative adaptation",
+      "source_filename": "scripts/java_v3/bootstrap.sh",
+      "source_sha256": "6aedee44637fb97d7188f0a8af0c0727f8c924c60df7d402e8a5373a759d5383"
+    },
+    {
+      "purpose": "package-relative adaptation",
+      "source_filename": "config/java-v3.json",
+      "source_sha256": "e35c37a8fbe24d7b55e0533c33050630f34f0e3cb817a1c64414151bc873de01"
+    }
+  ]
+}

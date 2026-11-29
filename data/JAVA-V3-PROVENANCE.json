@@ -1,0 +1,32 @@
+{
+  "derivative_sha256": "46fa50cb4eb4df755aee307a1255f92652b6284af3c2c95670f197ea47cbe9c4",
+  "http_status_counts": {
+    "jdk25": {
+      "200": 2,
+      "401": 8
+    },
+    "jdk27": {
+      "200": 2,
+      "401": 8
+    }
+  },
+  "independent_review_sha256": "bd5ce3db542bbcadeb17dff94a591b946d8a193197be414d97cc43d1207e57d5",
+  "independent_review_status": "pass",
+  "observed_group_counts": {
+    "jdk25": {
+      "X25519": 10
+    },
+    "jdk27": {
+      "X25519": 4,
+      "X25519MLKEM768": 6
+    }
+  },
+  "rows": 20,
+  "schema": "java-v3-curated-public-derivative",
+  "scope": "HTTP transport only; application completion not evaluated; HTTP 401 means authentication required and protocol support unknown.",
+  "source_evidence": {
+    "purpose": "20 reviewed sanitized paired observations",
+    "source_filename": "data/java-v3/paired-observations-public.csv",
+    "source_sha256": "46fa50cb4eb4df755aee307a1255f92652b6284af3c2c95670f197ea47cbe9c4"
+  }
+}

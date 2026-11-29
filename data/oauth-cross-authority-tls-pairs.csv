@@ -1,0 +1,6 @@
+resource_group,downstream_group,chain_pairs,distinct_resources,distinct_downstream_authorities
+hybrid,hybrid,14,14,14
+classical,hybrid,5,4,5
+classical,classical,3,3,3
+hybrid,classical,0,0,0
+unknown,unknown,0,0,0

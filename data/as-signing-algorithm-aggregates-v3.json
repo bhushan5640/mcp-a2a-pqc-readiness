@@ -1,0 +1,296 @@
+{
+  "ML_DSA_label_handling": {
+    "current_RFC_9964_names_verbatim": [
+      "ML-DSA-44",
+      "ML-DSA-65",
+      "ML-DSA-87"
+    ],
+    "legacy_compact_names_verbatim": [
+      "ML-DSA44",
+      "ML-DSA65",
+      "ML-DSA87"
+    ],
+    "matching_rule": "Case-insensitive raw label search for ML-DSA spellings; exact labels remain separate and are never rewritten or conflated.",
+    "observed_raw_label_document_counts": {}
+  },
+  "approved_wording": "Across104 exact-issuer metadata documents, no PQ signature algorithm label appeared in the four inspected fields. 33 documents advertised at least one such algorithm field; the other71 omitted all four. This describes metadata advertisements, not actual tokens or support.",
+  "core_field_union_document_counts": {
+    "documents_with_classical_asymmetric_labels": 33,
+    "documents_with_symmetric_mac_labels": 8,
+    "with_PQ_signature_algorithm_label": 0,
+    "with_any_algorithm_label": 33,
+    "with_any_inspected_field": 33,
+    "with_none_of_four_inspected_fields": 71,
+    "with_unclassified_observed_algorithm_label": 0
+  },
+  "field_results": {
+    "dpop_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {
+        "ES256": 9,
+        "ES384": 3,
+        "ES512": 9,
+        "EdDSA": 6,
+        "PS256": 8,
+        "PS384": 2,
+        "PS512": 2,
+        "RS256": 9,
+        "RS384": 3,
+        "RS512": 3
+      },
+      "algorithm_value_occurrence_counts_verbatim": {
+        "ES256": 9,
+        "ES384": 3,
+        "ES512": 9,
+        "EdDSA": 6,
+        "PS256": 8,
+        "PS384": 2,
+        "PS512": 2,
+        "RS256": 9,
+        "RS384": 3,
+        "RS512": 3
+      },
+      "document_denominator": 104,
+      "documents_with_any_string_value": 9,
+      "documents_with_field_present": 9,
+      "meaning": "Advertised DPoP proof signing algorithms; does not establish DPoP enforcement or proof use.",
+      "scope": "core_oauth_as_metadata",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 95,
+        "present_empty": 0,
+        "present_values": 9
+      }
+    },
+    "id_token_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {
+        "ES256": 4,
+        "ES256K": 1,
+        "EdDSA": 2,
+        "HS256": 6,
+        "RS256": 21
+      },
+      "algorithm_value_occurrence_counts_verbatim": {
+        "ES256": 4,
+        "ES256K": 1,
+        "EdDSA": 2,
+        "HS256": 6,
+        "RS256": 21
+      },
+      "document_denominator": 104,
+      "documents_with_any_string_value": 26,
+      "documents_with_field_present": 26,
+      "meaning": "OIDC ID-token signing advertisement; does not describe access tokens or actual issued tokens.",
+      "scope": "core_oauth_as_metadata",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 78,
+        "present_empty": 0,
+        "present_values": 26
+      }
+    },
+    "introspection_endpoint_auth_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {
+        "ES256": 6,
+        "ES384": 6,
+        "ES512": 6,
+        "EdDSA": 6,
+        "PS256": 6,
+        "PS384": 6,
+        "PS512": 6,
+        "RS256": 6,
+        "RS384": 6,
+        "RS512": 6
+      },
+      "algorithm_value_occurrence_counts_verbatim": {
+        "ES256": 6,
+        "ES384": 6,
+        "ES512": 6,
+        "EdDSA": 6,
+        "PS256": 6,
+        "PS384": 6,
+        "PS512": 6,
+        "RS256": 6,
+        "RS384": 6,
+        "RS512": 6
+      },
+      "document_denominator": 104,
+      "documents_with_any_string_value": 6,
+      "documents_with_field_present": 6,
+      "meaning": "Client assertion signing for introspection endpoint authentication; does not describe introspection response signing or access-token signing.",
+      "scope": "additional_explicit_signing_alg_field",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 98,
+        "present_empty": 0,
+        "present_values": 6
+      }
+    },
+    "request_object_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {},
+      "algorithm_value_occurrence_counts_verbatim": {},
+      "document_denominator": 104,
+      "documents_with_any_string_value": 0,
+      "documents_with_field_present": 0,
+      "meaning": "OIDC request-object signing advertisement; does not establish use of signed authorization request objects.",
+      "scope": "core_oauth_as_metadata",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 104,
+        "present_empty": 0,
+        "present_values": 0
+      }
+    },
+    "revocation_endpoint_auth_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {
+        "ES256": 8,
+        "ES384": 8,
+        "ES512": 8,
+        "EdDSA": 8,
+        "HS256": 2,
+        "HS384": 2,
+        "HS512": 2,
+        "PS256": 8,
+        "PS384": 8,
+        "PS512": 8,
+        "RS256": 8,
+        "RS384": 8,
+        "RS512": 8
+      },
+      "algorithm_value_occurrence_counts_verbatim": {
+        "ES256": 8,
+        "ES384": 8,
+        "ES512": 8,
+        "EdDSA": 8,
+        "HS256": 2,
+        "HS384": 2,
+        "HS512": 2,
+        "PS256": 8,
+        "PS384": 8,
+        "PS512": 8,
+        "RS256": 8,
+        "RS384": 8,
+        "RS512": 8
+      },
+      "document_denominator": 104,
+      "documents_with_any_string_value": 8,
+      "documents_with_field_present": 8,
+      "meaning": "Client assertion signing for revocation endpoint authentication; does not describe access-token signing.",
+      "scope": "additional_explicit_signing_alg_field",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 96,
+        "present_empty": 0,
+        "present_values": 8
+      }
+    },
+    "token_endpoint_auth_signing_alg_values_supported": {
+      "ML_DSA_like_value_document_counts_verbatim": {},
+      "algorithm_value_document_counts_verbatim": {
+        "ES256": 11,
+        "ES384": 9,
+        "ES512": 8,
+        "EdDSA": 8,
+        "HS256": 2,
+        "HS384": 2,
+        "HS512": 2,
+        "PS256": 9,
+        "PS384": 8,
+        "PS512": 8,
+        "RS256": 13,
+        "RS384": 10,
+        "RS512": 10
+      },
+      "algorithm_value_occurrence_counts_verbatim": {
+        "ES256": 11,
+        "ES384": 9,
+        "ES512": 8,
+        "EdDSA": 8,
+        "HS256": 2,
+        "HS384": 2,
+        "HS512": 2,
+        "PS256": 9,
+        "PS384": 8,
+        "PS512": 8,
+        "RS256": 13,
+        "RS384": 10,
+        "RS512": 10
+      },
+      "document_denominator": 104,
+      "documents_with_any_string_value": 13,
+      "documents_with_field_present": 13,
+      "meaning": "Client assertion signing for token endpoint authentication; does not describe access-token signing.",
+      "scope": "core_oauth_as_metadata",
+      "state_counts_mutually_exclusive": {
+        "invalid_array_items": 0,
+        "invalid_nonarray": 0,
+        "missing_unknown": 91,
+        "present_empty": 0,
+        "present_values": 13
+      }
+    }
+  },
+  "field_semantics": {
+    "dpop_signing_alg_values_supported": "Advertised DPoP proof signing algorithms; does not establish DPoP enforcement or proof use.",
+    "id_token_signing_alg_values_supported": "OIDC ID-token signing advertisement; does not describe access tokens or actual issued tokens.",
+    "introspection_endpoint_auth_signing_alg_values_supported": "Client assertion signing for introspection endpoint authentication; does not describe introspection response signing or access-token signing.",
+    "request_object_signing_alg_values_supported": "OIDC request-object signing advertisement; does not establish use of signed authorization request objects.",
+    "revocation_endpoint_auth_signing_alg_values_supported": "Client assertion signing for revocation endpoint authentication; does not describe access-token signing.",
+    "token_endpoint_auth_signing_alg_values_supported": "Client assertion signing for token endpoint authentication; does not describe access-token signing."
+  },
+  "independent_review_status": "pass",
+  "limitations": [
+    "A missing field is UNKNOWN, not evidence of lack of support.",
+    "Advertisements do not establish enforcement, use, or provider implementation capability.",
+    "No access-token signing algorithm was queried or measured; token endpoint client-auth and ID-token metadata are distinct roles.",
+    "The denominator is 104 documents associated with 80 exact issuer URI strings, not operators or all deployments.",
+    "The v2 collection sampled one deterministic MCP resource URL per selected authority and did not query all resources."
+  ],
+  "observed_label_classification": {
+    "PQ_signature_labels": [],
+    "classical_asymmetric_signature_labels": [
+      "ES256",
+      "ES256K",
+      "ES384",
+      "ES512",
+      "EdDSA",
+      "PS256",
+      "PS384",
+      "PS512",
+      "RS256",
+      "RS384",
+      "RS512"
+    ],
+    "classification_limit": "Every observed label belongs to the enumerated RSA, ECDSA, EdDSA or HMAC family. This finding does not rely on guessing all possible future PQ algorithm identifiers. HMAC is a symmetric MAC, not an asymmetric signature; it is not classified as quantum-broken from this observation.",
+    "symmetric_MAC_labels": [
+      "HS256",
+      "HS384",
+      "HS512"
+    ],
+    "unclassified_labels": []
+  },
+  "reproducibility_boundary": "This aggregate-only export omits raw metadata and issuer URL records. Verify published arithmetic offline; original raw-document reanalysis requires the separately retained source evidence.",
+  "schema": "as-algorithms-v3",
+  "scope": {
+    "exact_issuer_condition": "Returned JSON object issuer string exactly equals the expected issuer URI string.",
+    "exact_issuer_document_count": 104,
+    "measurement_boundary": "Metadata advertisements only. No token or JWT was requested or inspected; access-token signing algorithm was not measured.",
+    "missing_field_interpretation": "UNKNOWN; absence is not evidence of unsupported algorithms.",
+    "signature_algorithm_field_discovery": "Every JSON object property whose name ends in _signing_alg_values_supported is enumerated. The four requested OAuth AS fields are core; other matching fields are reported separately.",
+    "unique_expected_issuer_uri_string_count": 80,
+    "unit": "Unique AS discovery document representation keyed by exact expected issuer string, final metadata document URL (or requested URL if final absent), and body SHA-256."
+  },
+  "source_evidence_sha256": {
+    "aggregate_analysis": "0767bb2b375b7cd2d6a09aec08decf1c8740341c0316bffb75a82ed095c24358",
+    "independent_review": "a96c7e1118d1ce1931a75149bcd6ac0112ed59adc4946bfbcd3b5b7ced491586"
+  }
+}
