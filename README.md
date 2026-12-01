@@ -4,7 +4,7 @@
 
 Bhushan Lokhande, Red Sift | PKI Consortium PQC Conference, Amsterdam, 1-3 December 2026
 
-[Download the latest slides (PDF, 27 November 2026)](slides/PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf)
+[Download the latest slides (PDF, 1 December 2026)](slides/PKI-PQC-Amsterdam-FINAL-2026-12-01.pdf
 
 This repository contains the talk's curated data, findings and reproduction kits. Measurements are dated October and November 2026 observations of specific endpoints, client builds and configurations. The PDF is the latest local export, preserved without modification.
 
