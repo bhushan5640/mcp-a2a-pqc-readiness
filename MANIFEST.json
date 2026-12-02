@@ -21,19 +21,19 @@
       "sha256": "66295c762c4cb63dce8fff7693b4be18d436119d01275dfa51513e606bebb633"
     },
     {
-      "bytes": 3171,
+      "bytes": 3142,
       "path": "README.md",
-      "sha256": "d71d66b0b504959fdefecb65c7c35501f7e94214f6e69757167bb7b9484d1d37"
+      "sha256": "c08b1ede871e343a26adcd5347c871009d8bc7d02ee299965081830476e7d8e7"
     },
     {
-      "bytes": 3322,
+      "bytes": 3489,
       "path": "RELEASE-NOTES.md",
-      "sha256": "46dada3dbb70c07e9c95d8fe3a91610c60924bf21e08a10ebb2fcb8352ebd3f1"
+      "sha256": "a46fc7ac5e25e6e429071f9eca4425dfb175ff032b8a4b8b21d115733a3d9111"
     },
     {
-      "bytes": 22907,
+      "bytes": 22913,
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "fa1c5cd5fa69d3de96da9457d3b4b1ac195af7e5a3e2a13f4c4bc2cc43f03edc"
+      "sha256": "923317fe9d09755c8e470b53e88bd8be07f36016aeef21bf61349fe5f8d9fb98"
     },
     {
       "bytes": 6168,
@@ -351,9 +351,9 @@
       "sha256": "8daf65ec6e27904f9692e4c2a807df07d0a717b0d34467361b658534b8e42f00"
     },
     {
-      "bytes": 279453,
-      "path": "slides/PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
-      "sha256": "c2df893b4eeac5e87c625449d11b2c35aebfd691e81f224a8fcda4cce5d6b078"
+      "bytes": 327824,
+      "path": "slides/PKI-PQC-Amsterdam-FINAL.pdf",
+      "sha256": "0285b9c7d7760f1d58b499aef4818557515357c24292b801819a9549238dd469"
     }
   ],
   "manifest_self_hash_omitted": true,

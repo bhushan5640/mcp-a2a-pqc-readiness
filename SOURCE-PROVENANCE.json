@@ -299,9 +299,9 @@
       "transformation": "Documentation updated for combined release scope; licence terms retained"
     },
     {
-      "destination": "slides/PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
-      "source": "PKI-PQC-Amsterdam-FINAL-2026-11-27.pdf",
-      "source_sha256": "c2df893b4eeac5e87c625449d11b2c35aebfd691e81f224a8fcda4cce5d6b078",
+      "destination": "slides/PKI-PQC-Amsterdam-FINAL.pdf",
+      "source": "Conference Google Slides deck, PDF export on 2026-12-02",
+      "source_sha256": "0285b9c7d7760f1d58b499aef4818557515357c24292b801819a9549238dd469",
       "transformation": "byte-for-byte copy"
     },
     {

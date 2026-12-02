@@ -1,5 +1,7 @@
 # Release scope: 29 November 2026
 
+The [current presentation PDF](slides/PKI-PQC-Amsterdam-FINAL.pdf) is the 2 December export. The packaging and evidence notes below describe the 29 November release.
+
 This release combines the previously reviewed V3.1 data and reproduction package with later aggregate evidence and the unmodified 27 November presentation PDF. The existing November VS Code retest note is preserved byte for byte.
 
 ## Evidence dates and cohorts
